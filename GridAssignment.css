@@ -1,0 +1,60 @@
+body {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.container {
+    display: grid;
+    grid-template-rows: 2fr 1fr;
+    gap: 10px;
+    background-color: #e6f2ff;
+    border-radius: 15px;
+    padding: 20px;
+    width: 900px;
+    height: 900px;
+}
+
+.profile-section {
+    display: grid;
+    place-items: center;
+}
+
+.circle {
+    width: 40vw;   /* 40% of viewport width */
+    height: 40vw;  /* Maintains square aspect ratio */
+    max-width: 500px;  /* Optional: set a maximum size */
+    max-height: 500px;
+    border-radius: 50%;
+    border: 2px solid red;;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circle span {
+    color: red;
+    max-width: 450px;
+    word-wrap: break-word;
+}
+
+.bottom-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.hobbies, .aspiration {
+    background-color: #b3d9ff;
+    border: 2px solid red;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    text-align: center;
+    color: red;
+}
